@@ -1,4 +1,2 @@
-HEAD
 # FirstProject
 # FirstProjectKosyachenko
-fcb8e1c77b66d4332d28f9806744102f4b02ebdd
